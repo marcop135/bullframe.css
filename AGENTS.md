@@ -2,8 +2,6 @@
 
 Entry point for AI agents in this repository. Detailed maintainer rules live in [`CLAUDE.md`](CLAUDE.md).
 
-**Playbook:** [Cursor CLI playbook](https://github.com/marcop135/dotfiles/blob/main/docs/cursor-cli-playbook.md).
-
 ## Stack
 
 Native **CSS + PostCSS** (no Sass). Seven builds via Vite. Docs: **VitePress**. Visual regression: Playwright. Live docs: FTPS to Netsons. Docs Apache security + cache headers live in [`docs/public/.htaccess`](docs/public/.htaccess) (copied into the VitePress dist).
@@ -37,7 +35,7 @@ Do not add a `bullframe-modern.css` build back.
 - Ship ungated niche CSS APIs without `@supports` / progressive enhancement.
 - Force-push `main` unless explicitly requested.
 
-## Cursor CLI
+## Grok Build
 
-- Model: Composer 2.5 standard (`maxMode: false`).
-- Headless: `agent -p --force` from repo root with this file and `CLAUDE.md` in context.
+- Headless: `grok -p "<prompt>"` from the repo root; this file loads automatically.
+- Model and effort come from the user's Grok config; do not pin them here.

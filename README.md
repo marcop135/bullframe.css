@@ -23,15 +23,27 @@ Semantic by default. Any stack.
 
 ---
 
-One-stylesheet CSS framework for plain HTML: no build step, no JavaScript. Typography, forms, tables, buttons, and layout out of the box.
+Bullframe gives plain HTML a consistent look in light and dark mode. One stylesheet covers typography, forms, tables, buttons and layout, with no build step or JavaScript.
 
-Light or dark. Built for pages and forms: landings, docs, help centers, and marketing microsites.
+To try it on a simple booking page, add the stylesheet to your `<head>`:
 
 <!-- sri:cdn:start -->
 ```html
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bullframe.css">
 ```
 <!-- sri:cdn:end -->
+
+Then add this to the `<body>`. Bullframe styles the heading, label and date field directly, so you don't need to add any classes.
+
+```html
+<main>
+  <h1>Book a visit</h1>
+  <label for="visit">Visit date</label>
+  <input id="visit" type="date">
+</main>
+```
+
+All seven builds target [Browserslist defaults](docs/browser-support.md), with visual tests in Chromium, Firefox and WebKit. The [changelog](CHANGELOG.md) lists recent updates.
 
 [Check the docs →](https://bullframecss.marcopontili.com/)
 

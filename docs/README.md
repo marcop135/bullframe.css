@@ -1,6 +1,6 @@
 # Docs
 
-Index of the Bullframe CSS v7 docs. New here: start with [Getting started](getting-started.md). To see every element styled at once, open the [Kitchen sink](https://bullframecss.marcopontili.com/kitchen-sink/). Every page is also served as Markdown: append `.md` to the URL, or send `Accept: text/markdown`.
+Choose a build in [Getting started](getting-started.md) or compare the styles in the [Kitchen sink](https://bullframecss.marcopontili.com/kitchen-sink/). To read a page as Markdown, append `.md` to its URL or send `Accept: text/markdown`.
 
 ## Overview
 

@@ -62,11 +62,11 @@ For production, pin an exact version, point at a published `.min.css` file, and 
 ::: code-group
 
 ```html [jsDelivr]
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bullframe.css@7.0.3/dist/css/bullframe.min.css" integrity="sha384-HJtuqd6G8ppu9fzFd7MPLwcpA/fFWtKI9V+lBibY2PZaimFGaqMa9V8wR6jeVuiZ" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bullframe.css@7.1.0/dist/css/bullframe.min.css" integrity="sha384-U1jYgQ3NTTxnxNfQYRltyCrgfV/O8FWAv7fDzefHwb5H+tb3vYghg0ZmbZlgW+ax" crossorigin="anonymous" />
 ```
 
 ```html [cdnjs]
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bullframe.css/7.0.3/bullframe.min.css" integrity="sha384-HJtuqd6G8ppu9fzFd7MPLwcpA/fFWtKI9V+lBibY2PZaimFGaqMa9V8wR6jeVuiZ" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bullframe.css/7.1.0/bullframe.min.css" integrity="sha384-U1jYgQ3NTTxnxNfQYRltyCrgfV/O8FWAv7fDzefHwb5H+tb3vYghg0ZmbZlgW+ax" crossorigin="anonymous" />
 ```
 
 :::
@@ -80,7 +80,7 @@ For a quick drop-in, leave out the integrity hash. jsDelivr serves the latest re
 ```
 
 ```html [cdnjs]
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bullframe.css/7.0.3/bullframe.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bullframe.css/7.1.0/bullframe.min.css" />
 ```
 
 :::
@@ -123,7 +123,7 @@ import 'bullframe.css/utilities';
 
 ## Self-host
 
-Download the [v7.0.2 archive](https://github.com/marcop135/bullframe.css/archive/refs/tags/v7.0.2.zip) and serve the files in `dist/css/`.
+Download the [v7.1.0 archive](https://github.com/marcop135/bullframe.css/archive/refs/tags/v7.1.0.zip) and serve the files in `dist/css/`.
 
 ## Starter HTML
 
@@ -136,7 +136,7 @@ Download the [v7.0.2 archive](https://github.com/marcop135/bullframe.css/archive
     <meta charset="utf-8" />
     <title>Bullframe CSS Starter</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bullframe.css@7.0.3/dist/css/bullframe.min.css" integrity="sha384-HJtuqd6G8ppu9fzFd7MPLwcpA/fFWtKI9V+lBibY2PZaimFGaqMa9V8wR6jeVuiZ" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bullframe.css@7.1.0/dist/css/bullframe.min.css" integrity="sha384-U1jYgQ3NTTxnxNfQYRltyCrgfV/O8FWAv7fDzefHwb5H+tb3vYghg0ZmbZlgW+ax" crossorigin="anonymous" />
   </head>
   <body>
     <a class="bf-skip-link" href="#main">Skip to content</a>
@@ -157,7 +157,7 @@ Download the [v7.0.2 archive](https://github.com/marcop135/bullframe.css/archive
     <meta charset="utf-8" />
     <title>Bullframe CSS Classless Starter</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bullframe.css@7.0.3/dist/css/bullframe-classless.min.css" integrity="sha384-eXWpvdLANDaBojmCcs9lxyhtXOpgWAwwi3QPefkY1vUGfNhTSsRraNboQkWeCdIi" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bullframe.css@7.1.0/dist/css/bullframe-classless.min.css" integrity="sha384-Qm3pyhtFZ1Q5ixgJKhnQ1xN+BFjERgibZ/2S2H/2qU5GnC/g0ttjmDyyI/TTgweu" crossorigin="anonymous" />
     <style>
       body {
         margin-left: auto;

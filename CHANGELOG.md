@@ -7,6 +7,8 @@
 
 ## [Unreleased]
 
+## [7.1.0] - 2026-12-14
+
 ### Security
 
 - Update glob to 14.0.9 and minimatch to 11.0.13 in the CSS build tools.

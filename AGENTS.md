@@ -35,7 +35,6 @@ Do not add a `bullframe-modern.css` build back.
 - Ship ungated niche CSS APIs without `@supports` / progressive enhancement.
 - Force-push `main` unless explicitly requested.
 
-## Grok Build
+## Grok Build and Cursor
 
-- Headless: `grok -p "<prompt>"` from the repo root; this file loads automatically.
-- Model and effort come from the user's Grok config; do not pin them here.
+From the repository root, run `grok -p "<prompt>"` for Grok Build or `agent -p "<prompt>"` for Cursor. Both read `AGENTS.md`. Use the model and permissions configured in the client.

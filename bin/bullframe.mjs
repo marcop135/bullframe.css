@@ -6,7 +6,7 @@
  * no postinstall hook, and it never touches the framework's CSS.
  *
  *   npx bullframe.css skills list
- *   npx bullframe.css skills install [--target claude,cursor,codex,agents,dir] [--dir <path>]
+ *   npx bullframe.css skills install [--target claude,codex,grok,cursor,agents,dir] [--dir <path>]
  *   npx bullframe.css skills path
  */
 import { cp, mkdir, readFile, writeFile, access } from 'node:fs/promises';
@@ -28,11 +28,11 @@ const TOOL_TARGETS = {
   codex: { parent: '.agents', label: '.agents/skills' },
 };
 
-/** Cursor reads .claude/skills and .agents/skills, so it gets the Codex layout. */
-const ALIASES = { cursor: 'codex' };
+/** Grok Build and Cursor share the Codex layout. */
+const ALIASES = { grok: 'codex', cursor: 'codex' };
 
 /** Project directories that switch a tool layout on when no --target is given. */
-const DETECT = { '.claude': 'claude', '.agents': 'codex', '.cursor': 'codex' };
+const DETECT = { '.claude': 'claude', '.agents': 'codex', '.grok': 'codex', '.cursor': 'codex' };
 
 const KNOWN_TARGETS = [...Object.keys(TOOL_TARGETS), ...Object.keys(ALIASES), 'agents', 'dir'];
 
@@ -44,10 +44,10 @@ Usage
   npx bullframe.css skills path
 
 Install options
-  --target <list>   Comma separated: claude, cursor, codex, agents, dir.
+  --target <list>   Comma separated: claude, codex, grok, cursor, agents, dir.
                     Default: agents, plus claude when .claude exists and
-                    codex (.agents/skills) when .agents or .cursor exists.
-                    cursor installs the codex layout; Cursor reads both.
+                    codex when .agents, .grok or .cursor exists.
+                    codex, grok and cursor share .agents/skills.
   --dir <path>      Where the "dir" and "agents" targets copy the skills.
                     Default: ./${LOCAL_DIR}
   --dry-run         Print what would be written and exit without writing.

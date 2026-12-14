@@ -102,7 +102,7 @@ import 'bullframe.css';
 
 ## Agent skills
 
-Markdown skills for Claude, Cursor, and Codex. No server. No API key.
+Claude Code, Codex, Grok Build, and Cursor read the skills as local Markdown files.
 
 ```bash
 npx bullframe.css skills install

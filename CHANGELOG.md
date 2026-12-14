@@ -9,7 +9,7 @@
 
 ### Changed
 
-- Other copy: remove the dead dotfiles playbook link and replace the Cursor CLI section with Grok Build.
+- Install skills for Grok Build with `--target grok` or a `.grok` directory. Keep `--target cursor` available.
 
 ## [7.0.3] - 2026-11-26
 

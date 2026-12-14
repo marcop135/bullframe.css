@@ -7,6 +7,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Stop HTML validation from loading a parent checkout's configuration in nested worktrees.
+
 ### Changed
 
 - Install skills for Grok Build with `--target grok` or a `.grok` directory. Keep `--target cursor` available.

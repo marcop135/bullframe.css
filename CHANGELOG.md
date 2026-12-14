@@ -7,9 +7,21 @@
 
 ## [Unreleased]
 
+## [7.1.0] - 2026-12-14
+
+### Security
+
+- Update glob to 14.0.9 and minimatch to 11.0.13 in the CSS build tools.
+
+### Fixed
+
+- Stop HTML validation from loading a parent checkout's configuration in nested worktrees.
+
 ### Changed
 
-- Other copy: remove the dead dotfiles playbook link and replace the Cursor CLI section with Grok Build.
+- Show how to style a booking form without classes and link to browser support in the README.
+- Update Vite to 7.3.8, PostCSS to 8.5.35 and Playwright to 1.66.0.
+- Install skills for Grok Build with `--target grok` or a `.grok` directory. Keep `--target cursor` available.
 
 ## [7.0.3] - 2026-11-26
 

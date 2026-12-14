@@ -99,6 +99,18 @@ test('a .claude project also gets the Claude layout', async () => {
   await assertToolLayout(dir, path.join('.claude', 'skills'));
 });
 
+test('Grok Build shares one skill layout with Codex and Cursor', async () => {
+  const dir = await project();
+  await mkdir(path.join(dir, '.grok'));
+  await cli(dir, ['skills', 'install']);
+  await assertToolLayout(dir, path.join('.agents', 'skills'));
+  assert.ok(!existsSync(path.join(dir, '.grok', 'skills')));
+  const explicit = await project();
+  await cli(explicit, ['skills', 'install', '--target', 'grok']);
+  await assertToolLayout(explicit, path.join('.agents', 'skills'));
+  assert.ok(!existsSync(path.join(explicit, 'AGENTS.md')));
+});
+
 test('a .cursor project gets the .agents layout, never .cursor/skills', async () => {
   const dir = await project();
   await mkdir(path.join(dir, '.cursor'), { recursive: true });

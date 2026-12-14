@@ -9,7 +9,7 @@ Choose dark mode by build filename; no JavaScript is involved. System-default bu
 <!-- sri:cdn-system:start -->
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bullframe.css@7.0.3/dist/css/bullframe-system-default.min.css" integrity="sha384-MFi/HTLVjVrk8ZM52qk5I67jc3ZIVep+BwX/qDnxnv31CTBZyrwmR8uz5rrsYSAe" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bullframe.css@7.1.0/dist/css/bullframe-system-default.min.css" integrity="sha384-CsFJFhSy5c8HgTPvG0myrj+0QHsgBHQODH8AU0okduGLWxW9vmoCCek2xdanmMvd" crossorigin="anonymous" />
 ```
 
 <!-- sri:cdn-system:end -->
@@ -21,7 +21,7 @@ Choose dark mode by build filename; no JavaScript is involved. System-default bu
 <!-- sri:cdn-dark:start -->
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bullframe.css@7.0.3/dist/css/bullframe-dark.min.css" integrity="sha384-5kgvN1LvHqDM23hdIoX/YXlPbycqJaTXLqAOMZuim4LVInEjfXTYU2T3lzciPmry" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bullframe.css@7.1.0/dist/css/bullframe-dark.min.css" integrity="sha384-Iv+RzXkmYq6Oto0rKeVH3BJQ/X4Ma0dSk3p/F/efIUjJJJHIUJQ8cGBczzJA2IFI" crossorigin="anonymous" />
 ```
 
 <!-- sri:cdn-dark:end -->

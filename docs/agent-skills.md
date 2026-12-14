@@ -16,17 +16,17 @@ The default install writes:
 
 When a tool directory already exists in the project, the install also writes that tool's layout:
 
-| Directory found | Layout written    | Read by             |
-| --------------- | ----------------- | ------------------- |
-| `.claude`       | `.claude/skills/` | Claude Code, Cursor |
-| `.agents`       | `.agents/skills/` | Codex, Cursor       |
-| `.cursor`       | `.agents/skills/` | Codex, Cursor       |
+| Directory found                 | Layout written    | Read by                         |
+| ------------------------------- | ----------------- | ------------------------------- |
+| `.claude`                       | `.claude/skills/` | Claude Code, Grok Build, Cursor |
+| `.agents`, `.grok` or `.cursor` | `.agents/skills/` | Codex, Grok Build, Cursor       |
 
 ## Options
 
 ```bash
 npx bullframe.css skills install --target claude
 npx bullframe.css skills install --target codex
+npx bullframe.css skills install --target grok
 npx bullframe.css skills install --target cursor
 npx bullframe.css skills install --target agents
 npx bullframe.css skills install --target dir --dir <path>
@@ -35,15 +35,15 @@ npx bullframe.css skills list
 npx bullframe.css skills path
 ```
 
-| Option or command | Effect                                                                         |
-| ----------------- | ------------------------------------------------------------------------------ |
-| `--target <list>` | Comma-separated: `claude`, `codex`, `cursor`, `agents`, `dir`. Skips detection |
-| `--target cursor` | Same as `codex`: writes `.agents/skills/`                                      |
-| `--target agents` | `AGENTS.md` block plus the local copy only                                     |
-| `--dir <path>`    | Folder for the `dir` and `agents` copies. Default: `bullframe-skills`          |
-| `--dry-run`       | Prints the plan and writes nothing                                             |
-| `skills list`     | Lists the packaged skills                                                      |
-| `skills path`     | Prints the packaged skills folder                                              |
+| Option or command                    | Effect                                                                                 |
+| ------------------------------------ | -------------------------------------------------------------------------------------- |
+| `--target <list>`                    | Comma-separated: `claude`, `codex`, `grok`, `cursor`, `agents`, `dir`. Skips detection |
+| `--target grok` or `--target cursor` | Same as `codex`: writes `.agents/skills/`                                              |
+| `--target agents`                    | `AGENTS.md` block plus the local copy only                                             |
+| `--dir <path>`                       | Folder for the `dir` and `agents` copies. Default: `bullframe-skills`                  |
+| `--dry-run`                          | Prints the plan and writes nothing                                                     |
+| `skills list`                        | Lists the packaged skills                                                              |
+| `skills path`                        | Prints the packaged skills folder                                                      |
 
 ## The skills
 

@@ -1,6 +1,7 @@
 const { defineConfig } = require("html-validate");
 
 module.exports = defineConfig({
+  root: true,
   extends: ["html-validate:recommended", "html-validate:a11y"],
   rules: {
     // From html-validate:document. The demo pages are the framework's own

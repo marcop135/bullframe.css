@@ -7,21 +7,30 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Update Playwright to 1.66.1 and setup-node to 7.2.0 ([#160](https://github.com/marcop135/bullframe.css/issues/160)).
+
+### Security
+
+- Update glob, minimatch, domutils, css-select and css-what in the CSS build tools to clear audit advisories ([#160](https://github.com/marcop135/bullframe.css/issues/160)).
+- Build the docs with Vite 6.4.6 to clear the Vite and esbuild advisories ([#160](https://github.com/marcop135/bullframe.css/issues/160)).
+
 ## [7.1.0] - 2026-12-14
 
 ### Security
 
-- Update glob to 14.0.9 and minimatch to 11.0.13 in the CSS build tools.
+- Update glob to 14.0.9 and minimatch to 11.0.13 in the CSS build tools ([#152](https://github.com/marcop135/bullframe.css/pull/152)).
 
 ### Fixed
 
-- Stop HTML validation from loading a parent checkout's configuration in nested worktrees.
+- Stop HTML validation from loading a parent checkout's configuration in nested worktrees ([#151](https://github.com/marcop135/bullframe.css/pull/151), [#149](https://github.com/marcop135/bullframe.css/issues/149)).
 
 ### Changed
 
-- Show how to style a booking form without classes and link to browser support in the README.
-- Update Vite to 7.3.8, PostCSS to 8.5.35 and Playwright to 1.66.0.
-- Install skills for Grok Build with `--target grok` or a `.grok` directory. Keep `--target cursor` available.
+- Show how to style a booking form without classes and link to browser support in the README ([#147](https://github.com/marcop135/bullframe.css/pull/147), [#152](https://github.com/marcop135/bullframe.css/pull/152)).
+- Update Vite to 7.3.8, PostCSS to 8.5.35 and Playwright to 1.66.0 ([#152](https://github.com/marcop135/bullframe.css/pull/152)).
+- Install skills for Grok Build with `--target grok` or a `.grok` directory. Keep `--target cursor` available ([#150](https://github.com/marcop135/bullframe.css/pull/150), [#148](https://github.com/marcop135/bullframe.css/issues/148)).
 
 ## [7.0.3] - 2026-11-26
 

@@ -7,6 +7,15 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Update Playwright to 1.66.1 and setup-node to 7.2.0 ([#160](https://github.com/marcop135/bullframe.css/issues/160)).
+
+### Security
+
+- Update glob, minimatch, domutils, css-select and css-what in the CSS build tools to clear audit advisories ([#160](https://github.com/marcop135/bullframe.css/issues/160)).
+- Build the docs with Vite 6.4.6 to clear the Vite and esbuild advisories ([#160](https://github.com/marcop135/bullframe.css/issues/160)).
+
 ## [7.1.0] - 2026-12-14
 
 ### Security

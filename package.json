@@ -102,7 +102,7 @@
     "autoprefixer": "^10.4.24",
     "cssnano": "^7.1.2",
     "glob": "^15.0.21",
-    "html-validate": "^10.7.0",
+    "html-validate": "^11.30.0",
     "playwright": "1.66.1",
     "postcss": "^8.5.12",
     "postcss-import": "^16.1.1",
